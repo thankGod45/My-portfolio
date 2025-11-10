@@ -1,0 +1,166 @@
+@media (min-width: 640px) {
+  .project-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .project-card {
+    width: 48%;
+  }
+  .pro-details{
+    height: 180px;
+}
+  h1 {
+    font-size: 35px;
+    font-weight: 800;
+  }
+  .card {
+    height: 800px;
+  }
+  main {
+    padding: 100px 30px 10px 30px;
+  }
+  .header {
+    padding: 20px 30px;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .b-logo {
+    height: 32px;
+    width: 32px;
+  }
+  .fa-bars,
+  .fa-close {
+    font-size: 22px;
+  }
+  .content {
+    max-width: 500px;
+  }
+  .btn-3 {
+    width: 200px;
+    height: 50px;
+  }
+  footer {
+    padding: 30px;
+  }
+  .more{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .con-icon i{
+    font-size: 20px;
+  }
+}
+@media (min-width: 1024px) {
+  .hamburger,
+  .overlay {
+    display: none !important;
+  }
+  .dark-mode {
+    position: fixed;
+    bottom: 30px;
+    right: 5px;
+  }
+  nav {
+    display: flex !important;
+    background-color: transparent;
+    position: initial;
+    height: 0;
+    width: 27%;
+    padding: 0px 0px;
+  }
+  nav ul {
+    flex-direction: row;
+    gap: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 0;
+  }
+  .header {
+    padding: 25px 100px 25px 50px;
+  }
+  main {
+    padding: 200px 50px 10px 50px;
+  }
+  footer {
+    padding: 30px 50px;
+  }
+  .sec-one {
+    display: flex;
+    justify-content: space-between;
+  }
+  .card {
+    width: 50%;
+    height: 470px;
+    margin-top: -100px;
+  }
+  h1 {
+    font-size: 50px;
+  }
+  .con-1 {
+    max-width: 410px;
+  }
+  .about-cards {
+    display: flex;
+    gap: 20px;
+  }
+  .about-card-1 {
+    width: 55%;
+  }
+  .about-card-2 {
+    width: 45%;
+  }
+  .project-cards {
+    justify-content: space-between;
+  }
+  .project-card {
+    padding: 30px;
+  }
+  .b-form {
+    display: flex;
+    gap: 20px;
+  }
+  .form {
+    width: 55%;
+  }
+  .contact-details {
+    width: 45%;
+  }
+  .on-err, .on-war, .on-suc{
+    position: relative;
+    top: 30%;
+  }
+}
+@media (min-width: 1280px) {
+  main {
+    padding: 200px 130px 20px 130px;
+  }
+  nav {
+    width: 30%;
+  }
+  .header {
+    padding: 20px 70px 20px 130px;
+  }
+  .dark-mode {
+    right: 10px;
+  }
+  .card {
+    width: 35%;
+    height: 520px;
+  }
+  .content {
+    font-size: 18px;
+  }
+  .con-1 {
+    max-width: 60%;
+  }
+  h1 {
+    font-size: 70px;
+  }
+  footer {
+    padding: 30px 130px;
+  }
+}
